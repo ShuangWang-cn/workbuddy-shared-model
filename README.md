@@ -11,6 +11,22 @@
 
 ---
 
+## Download (no build required)
+
+Grab a prebuilt installer — no Python, no compiling:
+
+| Platform | File | Size |
+|---|---|---|
+| Windows x64 | [FullBars-1.3.1-Windows-x64.zip](https://github.com/ShuangWang-cn/workbuddy-shared-model/releases/download/v1.3.1/FullBars-1.3.1-Windows-x64.zip) | 34.6 MB |
+| macOS (Apple silicon) | [FullBars-1.3.1-macOS-arm64.dmg](https://github.com/ShuangWang-cn/workbuddy-shared-model/releases/download/v1.3.1/FullBars-1.3.1-macOS-arm64.dmg) | 32.1 MB |
+
+Or browse [Releases](../../releases/latest).
+
+Windows: unzip, run `FullBars.exe`. macOS: open the dmg and drag the app into Applications. The first launch is blocked by Gatekeeper / SmartScreen — this is a personal project without signing certificates. macOS: right-click the app → Open. Windows: "More info" → "Run anyway".
+
+> The "Quick start" below builds from source — only needed if you want to modify the code.
+
+
 ## Why this exists
 
 WorkBuddy gives you **free credits every day**. But you can only spend them inside
