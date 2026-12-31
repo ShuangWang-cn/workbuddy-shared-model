@@ -10,6 +10,22 @@
 
 ---
 
+## 直接下载（免编译）
+
+不想装 Python、不想编译，直接下现成安装包：
+
+| 平台 | 文件 | 大小 |
+|---|---|---|
+| Windows x64 | [FullBars-1.3.1-Windows-x64.zip](https://github.com/ShuangWang-cn/workbuddy-shared-model/releases/download/v1.3.1/FullBars-1.3.1-Windows-x64.zip) | 34.6 MB |
+| macOS（Apple 芯片） | [FullBars-1.3.1-macOS-arm64.dmg](https://github.com/ShuangWang-cn/workbuddy-shared-model/releases/download/v1.3.1/FullBars-1.3.1-macOS-arm64.dmg) | 32.1 MB |
+
+也可以到 [Releases](../../releases/latest) 页挑版本。
+
+Windows 解压后双击 `FullBars.exe`；macOS 双击 dmg，把 App 拖进「应用程序」。第一次打开会被系统拦（个人项目，没有签名证书），macOS 右键点 App → 打开，Windows 点「更多信息」→「仍要运行」。
+
+> 下面「快速开始」讲的是从源码构建，只给想改代码的人看。
+
+
 ## 为什么需要它
 
 WorkBuddy **每天送免费积分**，但这份额度**只能在 WorkBuddy 自己的窗口里花**。
